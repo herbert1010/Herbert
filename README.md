@@ -93,10 +93,10 @@ Here are some areas where I focus my engineering work:
 
 I'm always interested in connecting with blockchain developers, AI engineers, founders, and teams building innovative technology.
 
-- GitHub: https://github.com/YOUR_USERNAME
-- LinkedIn: YOUR_LINKEDIN_URL
-- Portfolio: YOUR_PORTFOLIO_URL
-- Email: YOUR_PUBLIC_EMAIL
+- GitHub: https://github.com/herbert1010
+- LinkedIn: www.linkedin.com/in/herbert-nocepida-11a57244b
+- Portfolio: https://solhuger.com
+- Email: admin@solhuger.com
 
 **Building the future at the intersection of Blockchain, AI, and decentralized technology.**
 
